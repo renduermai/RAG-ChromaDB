@@ -196,3 +196,8 @@ AI 回答：DeepSeek-R1 采用了大规模强化学习（RL）训练技术，在
 ## License
 
 本项目仅供学习与技术研究使用。
+
+## 联系方式 / Contact
+
+- 邮箱 / Email：[1124742205@qq.com](mailto:1124742205@qq.com)
+- 个人网站 / Website：[myrenduermai.com](https://myrenduermai.com)
